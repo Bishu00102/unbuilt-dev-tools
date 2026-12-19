@@ -39,7 +39,7 @@ Star counts and dates come from GitHub on the day the entry was checked.
 
 🟥 **Gap**
 
-**Being built:** [migration-rehearsal](https://github.com/Bishu00102/migration-rehearsal), Postgres for now.
+**Being built:** [migration-rehearsal](https://github.com/Bishu00102/migration-rehearsal) (v0.4). It covers Postgres and MySQL. It checks rollbacks, lost data, lock times, table rewrites and their disk/WAL cost, queries of the running app, and behaviour under simulated traffic, and can rehearse on masked samples.
 
 **The problem.** A migration that passes on an empty CI database can lock a big table for minutes, fail on real data (a `NOT NULL` on a column with nulls), or have a `down` migration that doesn't actually restore the old state. Teams find out in production.
 
